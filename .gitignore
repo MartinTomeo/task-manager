@@ -1,0 +1,47 @@
+# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+.idea-backup/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Local configuration
+local.properties
+
+# Android build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# Native build artifacts
+.cxx/
+.externalNativeBuild/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.hprof
+*.swp
+captures/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
